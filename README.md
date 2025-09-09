@@ -1,5 +1,6 @@
 Secure Enterprise Network Topology
 📌 Overview
+<img width="929" height="527" alt="Screenshot 2025-09-10 000357" src="https://github.com/user-attachments/assets/7565ceaa-277e-42d5-9247-9cebfab677fe" />
 
 This repository contains the design and configuration of a secure enterprise network lab built using Cisco devices (ASA Firewall, Routers, Switches). The project simulates a real-world enterprise environment with segmented VLANs, DMZ servers, Inside services, AAA authentication, and site-to-site VPN connectivity.
 
@@ -48,3 +49,4 @@ Understanding of VLAN segmentation, NAT/PAT, and ACLs.
 Deployment of AAA authentication and centralized security management.
 
 Building and troubleshooting VPN tunnels and GRE routing.
+
