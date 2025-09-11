@@ -1,7 +1,8 @@
 Secure Enterprise Network Topology
 
 📌 Overview
-<img width="929" height="527" alt="Screenshot 2025-09-10 000357" src="https://github.com/user-attachments/assets/7565ceaa-277e-42d5-9247-9cebfab677fe" />
+<img width="912" height="544" alt="image" src="https://github.com/user-attachments/assets/bd852465-371a-4f24-9ddf-a2fb40b65ce4" />
+
 
 This repository contains the design and configuration of a secure enterprise network lab built using Cisco devices (ASA Firewall, Routers, Switches). The project simulates a real-world enterprise environment with segmented VLANs, DMZ servers, Inside services, AAA authentication, and site-to-site VPN connectivity.
 
@@ -26,6 +27,8 @@ Firewall rules enforcing default deny from Outside to Inside.
 AAA (RADIUS) for centralized device login authentication.
 
 Syslog server integration for monitoring and accounting.
+
+FTP server to  back-up file and SMNP to remotely control configuration.
 
 VPN site-to-site for secure inter-site communication.
 
